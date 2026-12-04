@@ -11,7 +11,7 @@
  # Current Repository: C-Kuzy/C-Kuzy/README
  # CURRENT ACTIVE FILE REFERENCE...
 
- "Files This Repository Wants to Detect:"
+ "Files This Repository wants to Detect:"
   *.html linguist-detectable=true
 
  "Files This Repository is Restricing:"
