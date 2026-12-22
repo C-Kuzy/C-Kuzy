@@ -9,10 +9,7 @@
    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Rockwell&weight=700&size=30&letterSpacing=Tight&duration=3250&pause=550&color=FF0000&center=true&vCenter=true&width=550&lines=Good+Morning+...;Good+Evening+...;Good+Afternoon+...;Hello%2C+I'm+Connor+Kouznetsov+%E3%83%84" alt="Typing SVG" /></a></h1>
 
 
-<p align = "center">
-    <img src = "https://streak-stats.demolab.com/?user=C-Kuzy&theme=algolia&hide_border=false&border_color=ff0000&background=" 
-      alt = "C-Kuzy" />
-</p>
+<p align = "center"><img src="./profile/streak.svg" alt="GitHub Streak Stats"></p>
 
 <!-- Programming Language logos -->
 <h3 align="center"><strong>Programming Languages:</strong></h3>
@@ -42,14 +39,14 @@
         <td align="center" width="120"><img src="src/public/icons-Cloud-Tools/astro.png" alt="Astro" title="Astro" width="48" height="48" /><br><strong>Astro</strong></td>
         <td align="center" width="120"><img src="src/public/icons-Cloud-Tools/azure.png" alt="Azure" title="Azure" width="48" height="48" /><br><strong>Azure</strong></td>
         <td align="center" width="120"><img src="src/public/icons-Cloud-Tools/bootstrap.png" alt="Bootstrap" title="Bootstrap" width="48" height="48" /><br><strong>Bootstrap</strong></td>
-        <td align="center" width="120"><img src="src/public/icons-Cloud-Tools/googlecloud.png" alt="Google Cloud" title="Google Cloud" width="48" height="48" /><br><strong>Google Cloud</strong></td>
+        <td align="center" width="120"><img src="src/public/icons-Cloud-Tools/googlecloud.png" alt="GCP" title="Google Cloud Platform" width="48" height="48" /><br><strong>GCP</strong></td>
         <td align="center" width="120"><img src="src/public/icons-Cloud-Tools/kubernetes.png" alt="Kubernetes" title="Kubernetes" width="48" height="48" /><br><strong>Kubernetes</strong></td>
         <td align="center" width="120"><img src="src/public/icons-Cloud-Tools/nextjs.png" alt="Next.js" title="Next.js" width="48" height="48" /><br><strong>Next.js</strong></td>
     </tr>
     <tr>
         <td align="center" width="120"><img src="src/public/icons-Cloud-Tools/nodejs.png" alt="Node.js" title="Node.js" width="48" height="48" /><br><strong>Node.js</strong></td>
         <td align="center" width="120"><img src="src/public/icons-Cloud-Tools/openshift.png" alt="OpenShift" title="OpenShift" width="48" height="48" /><br><strong>OpenShift</strong></td>
-        <td align="center" width="120"><img src="src/public/icons-Cloud-Tools/rails.png" alt="Ruby on Rails" title="Ruby on Rails" width="48" height="48" /><br><strong>Ruby on Rails</strong></td>
+        <td align="center" width="120"><img src="src/public/icons-Cloud-Tools/rails.png" alt="Ruby on Rails" title="Ruby on Rails" width="48" height="48" /><br><strong>Rails {RoR}</strong></td>
         <td align="center" width="120"><img src="src/public/icons-Cloud-Tools/react.png" alt="React" title="React" width="48" height="48" /><br><strong>React</strong></td>
         <td align="center" width="120"><img src="src/public/icons-Cloud-Tools/resend.png" alt="Resend" title="Resend" width="48" height="48" /><br><strong>Resend</strong></td>
         <td align="center" width="120"><img src="src/public/icons-Cloud-Tools/tailwindcss.png" alt="Tailwind CSS" title="Tailwind CSS" width="48" height="48" /><br><strong>Tailwind CSS</strong></td>
