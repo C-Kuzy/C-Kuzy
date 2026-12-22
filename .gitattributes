@@ -13,6 +13,7 @@
 
  "Files This Repository wants to Detect:"
   *.html linguist-detectable=true
+  *.md linguist-detectable=true
 
  "Files This Repository is Restricing:"
   *.py linguist-detectable=false
