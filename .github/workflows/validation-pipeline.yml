@@ -13,6 +13,7 @@ on:
       - src/public/icons-Dev-Tools-Systems/**
       - src/public/README.md
       - .github/workflows/validation-pipeline.yml
+      - .github/workflows/streak-stats.yml
       - CKGHub.html
       - src/legacy-data/KzyRmLinks.html
       - src/legacy-data/KzySyntaxCode.html
@@ -28,6 +29,7 @@ on:
       - src/public/icons-Dev-Tools-Systems/**
       - src/public/README.md
       - .github/workflows/validation-pipeline.yml
+      - .github/workflows/streak-stats.yml
       - CKGHub.html
       - src/legacy-data/KzyRmLinks.html
       - src/legacy-data/KzySyntaxCode.html
