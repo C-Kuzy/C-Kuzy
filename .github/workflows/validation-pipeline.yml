@@ -1,0 +1,80 @@
+name: Validate README technology icons
+
+on:
+  pull_request:
+    branches:
+      - LIVE
+      - develop
+    paths:
+      - README.md
+      - src/public/icons-Programming/**
+      - src/public/icons-Cloud-Tools/**
+      - src/public/icons-AI-Frameworks-Tools/**
+      - src/public/icons-Dev-Tools-Systems/**
+      - src/public/README.md
+      - .github/workflows/validation-pipeline.yml
+      - CKGHub.html
+      - src/legacy-data/KzyRmLinks.html
+      - src/legacy-data/KzySyntaxCode.html
+  push:
+    branches:
+      - LIVE
+      - develop
+    paths:
+      - README.md
+      - src/public/icons-Programming/**
+      - src/public/icons-Cloud-Tools/**
+      - src/public/icons-AI-Frameworks-Tools/**
+      - src/public/icons-Dev-Tools-Systems/**
+      - src/public/README.md
+      - .github/workflows/validation-pipeline.yml
+      - CKGHub.html
+      - src/legacy-data/KzyRmLinks.html
+      - src/legacy-data/KzySyntaxCode.html
+
+jobs:
+  validate-icons:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check icon references
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          icon_count=0
+          pages=(README.md CKGHub.html src/legacy-data/KzyRmLinks.html src/legacy-data/KzySyntaxCode.html)
+          for icon_dir in src/public/icons-Programming src/public/icons-Cloud-Tools src/public/icons-AI-Frameworks-Tools src/public/icons-Dev-Tools-Systems; do
+            for icon in "$icon_dir"/*.png; do
+              [[ -f "$icon" ]] || continue
+              icon_count=$((icon_count + 1))
+              for page in "${pages[@]}"; do
+                image_reference="$icon"
+                if [[ "$page" == src/legacy-data/* ]]; then
+                  image_reference="../public/${icon#src/public/}"
+                fi
+                if ! grep -Fq "$image_reference" "$page"; then
+                  echo "$page does not reference $image_reference"
+                  exit 1
+                fi
+              done
+            done
+          done
+
+          if [[ "$icon_count" -eq 0 ]]; then
+            echo "No technology PNG icons found"
+            exit 1
+          fi
+
+          for page in "${pages[@]}"; do
+            while IFS= read -r image_reference; do
+              resolved_path="$image_reference"
+              if [[ "$page" == src/legacy-data/* ]]; then
+                resolved_path="src/legacy-data/$image_reference"
+              fi
+              [[ -f "$resolved_path" ]] || {
+                echo "$page references missing icon: $image_reference"
+                exit 1
+              }
+            done < <(grep -oE '(src/public|\.\./public)/icons-(Programming|Cloud-Tools|AI-Frameworks-Tools|Dev-Tools-Systems)/[^" )]+' "$page" || true)
+          done
