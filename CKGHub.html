@@ -1,5 +1,4 @@
 <!-- Welcome to the C-Kuzy/README.md file! Feel free to use any of the code I have below!-->
-
 <!DOCTYPE HTML-5>
 <html lang="en" data-darkreader-mode="dynamic" data-darkreader="dark" injected="true">
 
@@ -11,8 +10,7 @@
         a {
             text-decoration: none;
             display: inline-block;
-            margin: 0;
-            padding: 0;
+            margin: 0; padding: 0;
         }
         p { font-size: 10; }
         p a { font-size: 16px; }
@@ -72,21 +70,15 @@
         }
 
         /* Back to Top Link */
-        .back-to-top-btn {
-            color: white;
-            text-decoration: none;
-            margin: 0 10px;
-            transition: color 0.3s ease;
-        }
-
+        .back-to-top-btn { color: white; text-decoration: none; margin: 0 10px; transition: color 0.3s ease; }
         .back-to-top-btn:hover { color: #00d4ff; }
+        .profile-info-table { margin: 12px auto; border-collapse: collapse; color: white;}
+        .profile-info-table th,
+        .profile-info-table td { padding: 8px 12px; border: 1px solid #555; text-align: center;}
 
         /* Jet-Away Animation Elements */
         .jet-element {
-            position: absolute;
-            pointer-events: none;
-            z-index: 1000;
-        }
+            position: absolute; pointer-events: none; z-index: 1000; }
 
         /* EULA Modal */
         .eula-modal {
@@ -105,12 +97,7 @@
         }
 
         .eula-modal.active { top: 0; }
-
-        .eula-content {
-            max-width: 800px;
-            margin: 0 auto;
-            line-height: 1.6;
-        }
+        .eula-content { max-width: 800px; margin: 0 auto; line-height: 1.6; }
 
         .eula-close {
             position: fixed;
@@ -126,22 +113,11 @@
             font-size: 16px;
         }
 
-        .eula-close:hover {
-            background: #00d4ff;
-            color: black;
-        }
+        .eula-close:hover {background: #00d4ff; color: black;}
 
         /* Jet-away animation classes */
-        @keyframes jetAway {
-            to {
-                transform: translate(var(--dx), var(--dy)) scale(0);
-                opacity: 0;
-            }
-        }
-
-        .jet-away {
-            animation: jetAway 1s ease-out forwards;
-        }
+        @keyframes jetAway { to {transform: translate(var(--dx), var(--dy)) scale(0); opacity: 0;} }
+        .jet-away { animation: jetAway 1s ease-out forwards; }
     </style>
 </head>
 <body style="background-color: black", text="white">
@@ -150,55 +126,12 @@
     <!-- Introduction Line w/ Impactful & Professional Statement -->
     <h1 align="center"><strong>Hello, I'm Connor Kouznetsov ツ</strong></h1>
 
-    <!-- Basic Information: Geographic Location -->
-    <p><h3 align="center">
-        <a>
-            <strong>📡: Tampa, FL</strong>
-            &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-            <!-- DON'T FORGET TO ADD "C-Kuzy" to the 'username'-->
-            <img src="https://komarev.com/ghpvc/?username=C-Kuzy&label=Profile%20views&color=0e75b6&style=flat"
-                alt="C-Kuzy" width="125" align="center" />
-            &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-            <strong> EST 2024 </strong>
-        </a>
-    </h3></p>
-
-    <h3 align="center"><strong>Uprising Undergrad Senior @ The University of South Florida</strong></h3>
-    <h3 align="center"><strong>Degree: Computer Science Engineering (B.S.C.S.E.)</strong></h3>
-
-    <!-- Customized Degree Progression Bar -->
-    <div style="max-width: 600px; margin: 20px auto; padding: 0 20px;">
-        
-        <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
-            <span style="color: white; font-size: 14px;">Credits Completed</span>
-            <span style="color: white; font-size: 14px;"><strong id="credits-completed">0</strong> / 120 (<span id="percentage">0</span>%)</span>
-        </div>
-        <div style="width: 100%; background-color: #333; border-radius: 10px; border: 2px solid #555; position: relative; height: 30px; overflow: hidden;">
-            <div style="position: absolute; top: 0; left: 0; height: 30px; display: flex; width: 100%;">
-                <div id="progress-bar" style="width: 0%; height: 100%; background-color: #32CD32; transition: width 0.5s ease; flex-shrink: 0;"></div>
-                <div id="upcoming-bar" style="width: 0%; height: 100%; background-color: #FFD700; transition: width 0.5s ease; flex-shrink: 0;"></div>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        /* IMPORTANT: SET CURRENT CREDITS  (change this number as you progress) */
-        const currentCredits = 86; /* TOTAL CREDITS EARNED PER CURRENT SEMESTER */
-        const totalCredits = 120;
-        const percentage = Math.round((currentCredits / totalCredits) * 100);
-
-        const upcomingCredits = 16 /* TOTAL CREDITS FOR FOLLOWING SEMESTER */
-        const updatecurrCredits = currentCredits + upcomingCredits
-        const percentageupdate = Math.round(( updatecurrCredits/totalCredits ) * 100)
-        const upcomingPercentage = Math.round((upcomingCredits / totalCredits) * 100);
-        
-        document.getElementById('credits-completed').textContent = updatecurrCredits;
-        document.getElementById('percentage').textContent = percentageupdate;
-        document.getElementById('progress-bar').style.width = percentage + '%';
-        document.getElementById('upcoming-bar').style.width = upcomingPercentage + '%';
-    </script>
-
-    <h3 align="center">Currently Learning: <strong>SWE + SDE + AI/ML Principles</strong></h3>
+    <p align="center">
+        <a href="https://www.linkedin.com/in/ckusf04/" target="_blank" rel="noreferrer" style="display:inline-flex; align-items:center; gap:8px; margin:4px; padding:8px 14px; border-radius:8px; background-color:#00395c; color:#fff; font-weight:bold; text-decoration:none;"><img src="src/public/icons-Contact-Me/linkedin.png" alt="LinkedIn" width="27.5" height="27.5" />LinkedIn</a>
+        <a href="https://ckouznetsov.vercel.app/" target="_blank" rel="noreferrer" style="display:inline-flex; align-items:center; gap:8px; margin:4px; padding:8px 14px; border-radius:8px; background-color:#590000; color:#fff; font-weight:bold; text-decoration:none;"><img src="src/public/icons-Contact-Me/web-icon.png" alt="Web Portfolio" width="27.5" height="27.5" />Web Portfolio</a>
+        <a href="https://ckouznetsov-linkcluster.vercel.app/" target="_blank" rel="noreferrer" style="display:inline-flex; align-items:center; gap:8px; margin:4px; padding:8px 14px; border-radius:8px; background-color:#21003d; color:#fff; font-weight:bold; text-decoration:none;"><img src="src/public/icons-Contact-Me/linkcluster.png" alt="ProLinkCluster" width="27.5" height="27.5" />ProLinkCluster</a>
+        <a href="mailto:c.kuzy92@gmail.com" style="display:inline-flex; align-items:center; gap:8px; margin:4px; padding:8px 14px; border-radius:8px; background-color:#050052; color:#fff; font-weight:bold; text-decoration:none;"><img src="src/public/icons-Contact-Me/gmail.png" alt="Gmail" height="27.5" />Gmail</a>
+    </p>
 
     <!-- Programming language logos -->
     <h3 align="center"><strong>Programming Languages:</strong></h3>
@@ -292,19 +225,37 @@
         </tr>
     </table>
 
+    <h3 align="center"><strong>Basic Information:</strong></h3>
+    <table class="profile-info-table">
+        <tr>
+            <th>LOCATION</th>
+            <th>ACCOUNT CREATED</th>
+            <th>TOTAL TIME</th>
+        </tr>
+        <tr>
+            <td>Tampa Bay, FL</td>
+            <td>February 27th, 2024 (02/27/2024)</td>
+            <td>2 Years + 9 Months</td>
+        </tr>
+    </table>
+    <table class="profile-info-table">
+        <tr>
+            <th>ACADEMIC INSTITUTION</th>
+            <th>DEPARTMENT</th>
+            <th>DEGREE CONCENTRATION</th>
+        </tr>
+        <tr>
+            <td>University of South Florida</td>
+            <td>College of Engineering</td>
+            <td>B.S. in Computer Science</td>
+        </tr>
+        <tr>
+            <td>University of Florida</td>
+            <td>College of Engineering</td>
+            <td>M.S. in AI Systems</td>
+        </tr>
+    </table>
 
-    <h3 align="center"><strong>Need to Contact Me?:</strong></h3>
-    <p align="center">
-        <a href="https://www.linkedin.com/in/ckusf04/" target="_blank" rel="noreferrer">
-            <img src="https://cdn2.iconfinder.com/data/icons/social-media-2285/512/1_Linkedin_unofficial_colored_svg-64.png"
-                alt="LinkedIn" width="50" height="50" /> </a>
-        <a href="mailto:c.kuzy92@gmail.com" target="_blank" rel="noreferrer">
-            <img src="https://cdn4.iconfinder.com/data/icons/logos-brands-in-colors/48/google-gmail-64.png"
-                alt="Business Email" width="50" height="50" /> </a>
-        <a href="mailto:ckouznetsov@usf.edu" target="_blank" rel="noreferrer">
-            <img src="https://cdn4.iconfinder.com/data/icons/social-media-logos-6/512/74-outlook-64.png"
-                alt="School Email" width="50" height="50" /> </a>
-    </p>
     <footer>
         <p align="center" text-md>
             © 2025 C-Kuzy Solutions |
