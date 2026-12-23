@@ -1,0 +1,41 @@
+name: Update streak stats
+
+on:
+  schedule:
+    - cron: "0 * * * *" # Run every hour (UTC)
+  push:
+    # These branch filters apply only to this profile repository's push events.
+    branches:
+      - LIVE
+    paths-ignore:
+      - "profile/streak.svg" # Do not rerun for the generated output
+  workflow_dispatch: # Run manually from the Actions tab
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/LIVE'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Generate streak stats
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&theme=dark-smoky&hide_border=false&border_radius=25&locale=en&timezone=America/New_York&mode=daily&type=svg&disable_animations=true&card_height=200
+          path: profile/streak.svg
+          token: ${{ secrets.STREAK_STATS_TOKEN }}
+
+      - name: Commit streak stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add profile/streak.svg
+          if git diff --cached --quiet; then
+            echo "NO Streak Stats Changes to Commit."
+            exit 0
+          fi
+          git commit -m "Update Streak Stats"
+          git push
