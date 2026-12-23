@@ -7,10 +7,11 @@ on:
       - develop
     paths:
       - README.md
-      - src/public/icons-Programming/**
-      - src/public/icons-Cloud-Tools/**
       - src/public/icons-AI-Frameworks-Tools/**
+      - src/public/icons-Cloud-Tools/**
+      - src/public/icons-Contact-Me/**
       - src/public/icons-Dev-Tools-Systems/**
+      - src/public/icons-Programming/**
       - src/public/README.md
       - .github/workflows/validation-pipeline.yml
       - .github/workflows/streak-stats.yml

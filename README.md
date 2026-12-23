@@ -6,8 +6,14 @@
 
 <!-- Introduction Line w/ Impactful & Professional Statement-->
 <h1>
-   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Rockwell&weight=700&size=30&letterSpacing=Tight&duration=3250&pause=550&color=FF0000&center=true&vCenter=true&width=550&lines=Good+Morning+...;Good+Evening+...;Good+Afternoon+...;Hello%2C+I'm+Connor+Kouznetsov+%E3%83%84" alt="Typing SVG" /></a></h1>
+   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Rockwell&weight=700&size=35&letterSpacing=Tight&duration=3250&pause=550&color=FF0000&center=true&vCenter=true&width=550&lines=Good+Morning+...;Good+Evening+...;Good+Afternoon+...;I'm+Connor+Kouznetsov+%E3%83%84" alt="Typing SVG" /></a></h1>
 
+<p align="center">
+    <a href="https://www.linkedin.com/in/ckusf04/" target="_blank" rel="noreferrer" style="display:inline-flex; align-items:center; gap:8px; margin:4px; padding:8px 14px; border-radius:8px; background-color:#00395c; color:#fff; font-weight:bold; text-decoration:none;"><img src="src/public/icons-Contact-Me/linkedin.png" alt="LinkedIn" width="27.5" height="27.5" />LinkedIn</a>
+    <a href="https://ckouznetsov.vercel.app/" target="_blank" rel="noreferrer" style="display:inline-flex; align-items:center; gap:8px; margin:4px; padding:8px 14px; border-radius:8px; background-color:#590000; color:#fff; font-weight:bold; text-decoration:none;"><img src="src/public/icons-Contact-Me/web-icon.png" alt="Web Portfolio" width="27.5" height="27.5">Web Portfolio</a>
+    <a href="https://ckouznetsov-linkcluster.vercel.app/" target="_blank" rel="noreferrer" style="display:inline-flex; align-items:center; gap:8px; margin:4px; padding:8px 14px; border-radius:8px; background-color:#21003d; color:#fff; font-weight:bold; text-decoration:none;"><img src="src/public/icons-Contact-Me/linkcluster.png" alt="ProLinkCluster" width="27.5" height="27.5" />ProLinkCluster</a>
+    <a href="mailto:c.kuzy92@gmail.com" style="display:inline-flex; align-items:center; gap:8px; margin:4px; padding:8px 14px; border-radius:8px; background-color:#050052; color:#fff; font-weight:bold; text-decoration:none;"><img src="src/public/icons-Contact-Me/gmail.png" alt="Gmail" height="27.5" />Gmail</a>
+</p>
 
 <p align = "center"><img src="./profile/streak.svg" alt="GitHub Streak Stats"></p>
 
@@ -103,24 +109,10 @@
     </tr>
 </table>
 
-
-<h3 align="center"><strong>Need to Contact Me?:</strong></h3>
-<p align="center">
-    <a href="https://www.linkedin.com/in/ckusf04/" target="_blank" rel="noreferrer">
-        <img src="https://cdn2.iconfinder.com/data/icons/social-media-2285/512/1_Linkedin_unofficial_colored_svg-64.png"
-            alt="LinkedIn" width="50" height="50" /> </a>
-    <a href="mailto:c.kuzy92@gmail.com" target="_blank" rel="noreferrer">
-        <img src="https://cdn4.iconfinder.com/data/icons/logos-brands-in-colors/48/google-gmail-64.png"
-            alt="Business Email" width="50" height="50" /> </a>
-    <a href="mailto:ckouznetsov@usf.edu" target="_blank" rel="noreferrer">
-        <img src="https://cdn4.iconfinder.com/data/icons/social-media-logos-6/512/74-outlook-64.png"
-            alt="School Email" width="50" height="50" /> </a>
-</p>
-
 <!-- Basic Information -->
 <h4>
 
-| **LOCATION** | **CREATED** | **TOTAL TIME** |
+| **LOCATION** | **ACCOUNT CREATED** | **TOTAL TIME** |
 | --- | --- | --- |
 | `Tampa Bay, FL` | `February 27th, 2024 (02/27/2024)` | `2 Years + 9 Months` |
 
